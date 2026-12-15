@@ -1,2 +1,41 @@
-# ai-cybersecurity-learning
-My learning notes and roadmap for AI, generative AI and cybersecurity, with certifications.
+# AI & Cybersecurity Learning
+
+My learning notes and roadmap for artificial intelligence, generative AI and cybersecurity.
+
+## About Me
+
+I am Abu Sufian, a CSE student at United International University (UIU), Dhaka, Bangladesh. I am interested in **Artificial Intelligence, AGI and Cybersecurity**, and I am learning step by step through courses, certifications and practice.
+
+## Focus Areas
+
+- 🤖 Artificial Intelligence and Generative AI
+- 🧠 Machine Learning and Data Science
+- 🛡️ Cybersecurity and Ethical Hacking
+- 🕸️ Graph databases with Neo4j
+- 💻 Programming fundamentals with Python and C
+
+## Certifications
+
+| Certification | Issuer |
+|---|---|
+| Neo4j Certified Professional | Neo4j |
+| Ethical Hacker | Cisco |
+| FortiGate 7.6 Operator | Fortinet |
+| Neo4j & Generative AI Certification | Neo4j |
+| AI Fundamentals with IBM SkillsBuild | IBM |
+| Data Science Essentials with Python | Cisco |
+
+## Learning Roadmap
+
+- [x] Python basics
+- [x] C programming
+- [x] Cybersecurity fundamentals
+- [ ] Machine learning basics (in progress)
+- [ ] Deep learning (planned)
+- [ ] Ethical hacking practice (planned)
+
+## Author
+
+Abu Sufian — CSE Student, United International University
+
+LinkedIn: https://www.linkedin.com/in/abu-sufian-cse/
