@@ -4,7 +4,7 @@ My learning notes and roadmap for artificial intelligence, generative AI and cyb
 
 ## About Me
 
-I am Abu Sufian, a CSE student at United International University (UIU), Dhaka, Bangladesh. I am interested in **Artificial Intelligence, AGI and Cybersecurity**, and I am learning step by step through courses, certifications and practice.
+I am Abu Sufian, a CSE student and Open Learner from Dhaka, Bangladesh. I am interested in **Artificial Intelligence, AGI and Cybersecurity**, and I am learning step by step through courses, certifications and practice.
 
 ## Focus Areas
 
@@ -36,6 +36,6 @@ I am Abu Sufian, a CSE student at United International University (UIU), Dhaka, 
 
 ## Author
 
-Abu Sufian — CSE Student, United International University
+Abu Sufian — CSE Student | Open Learner
 
 LinkedIn: https://www.linkedin.com/in/abu-sufian-cse/
